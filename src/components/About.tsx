@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { SectionHeading } from "./SectionHeading";
 
@@ -103,18 +104,14 @@ export function About() {
             viewport={{ once: true, margin: "-60px" }}
             transition={{ duration: 0.5, delay: 0.2 }}
           >
-            <div className="aspect-[4/3] bg-bg-alt border border-border rounded-sm flex items-center justify-center">
-              <p className="text-text-muted text-sm text-center px-4 leading-relaxed">
-                [Photo, Santosh at WEF / Davos / speaking event]
-                <br />
-                <span className="text-xs mt-1 block">
-                  Supply: candid/event photo, min 640×480px
-                </span>
-                <br />
-                <span className="text-xs block">
-                  Path: public/images/about-event.jpg
-                </span>
-              </p>
+            <div className="aspect-[4/3] rounded-sm overflow-hidden">
+              <Image
+                src="/images/about-event.jpg"
+                alt="Santosh Pandey receiving an award at a JCI event"
+                width={1024}
+                height={683}
+                className="w-full h-full object-cover"
+              />
             </div>
           </motion.div>
         </div>

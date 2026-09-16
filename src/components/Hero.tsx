@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { AnimatedCounter } from "./AnimatedCounter";
 
@@ -24,18 +25,15 @@ export function Hero() {
           transition={{ duration: 0.7, ease: "easeOut" }}
           className="w-full lg:w-[380px] xl:w-[440px] shrink-0 order-1 lg:order-2"
         >
-          <div className="aspect-[3/4] bg-bg-alt border border-border rounded-sm flex items-center justify-center">
-            <p className="text-text-muted text-sm text-center px-6 leading-relaxed">
-              [Portrait, Santosh Pandey]
-              <br />
-              <span className="text-xs mt-1 block">
-                Supply: professional portrait photo, min 800×1067px
-              </span>
-              <br />
-              <span className="text-xs block">
-                Path: public/images/portrait.jpg
-              </span>
-            </p>
+          <div className="aspect-[3/4] rounded-sm overflow-hidden">
+            <Image
+              src="/images/portrait.jpg"
+              alt="Santosh Pandey speaking on stage"
+              width={880}
+              height={1173}
+              priority
+              className="w-full h-full object-cover object-top"
+            />
           </div>
         </motion.div>
 
