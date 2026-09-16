@@ -33,6 +33,9 @@ export function Teaching() {
               {item.detail && (
                 <p className="text-sm text-text-muted mt-0.5">{item.detail}</p>
               )}
+              {item.period && (
+                <p className="text-xs text-text-muted/60 mt-0.5">{item.period}</p>
+              )}
             </div>
           </motion.div>
         ))}

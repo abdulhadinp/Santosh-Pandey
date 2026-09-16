@@ -6,15 +6,10 @@ import { AnimatedCounter } from "./AnimatedCounter";
 
 const STATS = [
   { label: "Forbes 30 Under 30 Asia", value: "2022" },
-  { label: "Companies Co-Founded", value: "2", suffix: "" },
+  { label: "Ventures Co-Founded", value: "4", suffix: "" },
   { label: "Young Leaders, Goal by 2027", value: "1,000" },
-  { label: "Country Manager, Yango Nepal", value: "Since 2025" },
+  { label: "Country Manager, Yango Nepal", value: "Since 2026" },
 ];
-
-const stagger = {
-  hidden: {},
-  show: { transition: { staggerChildren: 0.12, delayChildren: 0.1 } },
-};
 
 const EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
@@ -28,62 +23,74 @@ const fadeScale = {
   show: { opacity: 1, scale: 1, transition: { duration: 0.8, ease: EASE } },
 };
 
+const stagger = {
+  hidden: {},
+  show: { transition: { staggerChildren: 0.12, delayChildren: 0.1 } },
+};
+
 export function Hero() {
   return (
     <section
       className="relative min-h-[100svh] flex flex-col justify-end pt-20 pb-10 sm:pb-16 overflow-hidden"
       aria-label="Hero"
     >
+      {/* ===== MOBILE LAYOUT (stacked: headline → image → subtext) ===== */}
       <motion.div
         variants={stagger}
         initial="hidden"
         animate="show"
-        className="section-padding flex-1 flex flex-col lg:flex-row lg:items-center gap-8 lg:gap-16"
+        className="lg:hidden section-padding flex-1 flex flex-col gap-6 pt-4"
       >
-        {/* Text content - first on mobile, left on desktop */}
-        <div className="flex-1 order-1 lg:order-1 pt-4 lg:pt-0">
+        {/* 1. Eyebrow + Headline */}
+        <div>
           <motion.p
             variants={fadeUp}
-            className="text-xs sm:text-sm font-body uppercase tracking-[0.18em] text-accent font-medium mb-5"
+            className="text-xs sm:text-sm font-body uppercase tracking-[0.18em] text-accent font-medium mb-4"
           >
-            Kathmandu, Nepal &middot; Forbes 30 Under 30 Asia 2022
+            Forbes 30 Under 30 Asia 2022 &middot; Entrepreneur &middot; Global
+            Shaper &middot; Yango Nepal
           </motion.p>
-
           <motion.h1
             variants={fadeUp}
-            className="font-display text-[2.25rem] sm:text-5xl lg:text-6xl xl:text-[4.5rem] font-semibold leading-[1.06] tracking-[-0.02em] text-text max-w-2xl"
+            className="font-display text-[2.25rem] sm:text-5xl font-semibold leading-[1.06] tracking-[-0.02em] text-text"
           >
             Building the businesses and leaders that will define Nepal&rsquo;s
             next decade.
           </motion.h1>
+        </div>
 
+        {/* 2. Image */}
+        <motion.div variants={fadeScale} className="w-full max-w-sm mx-auto">
+          <div className="aspect-[3/4] rounded-md overflow-hidden shadow-2xl shadow-black/10">
+            <Image
+              src="/images/portrait.jpg"
+              alt="Santosh Pandey speaking on stage"
+              width={880}
+              height={1173}
+              priority
+              className="w-full h-full object-cover object-top"
+            />
+          </div>
+        </motion.div>
+
+        {/* 3. Subtext + CTAs */}
+        <div>
           <motion.p
             variants={fadeUp}
-            className="mt-6 text-base sm:text-[1.125rem] text-text-muted leading-[1.7] max-w-xl"
+            className="text-base sm:text-[1.125rem] text-text-muted leading-[1.7] max-w-xl"
           >
-            Santosh Pandey leads Yango&rsquo;s ride-hailing business in Nepal,
-            co-founded two of the country&rsquo;s best-known consumer brands, and
-            is training the next generation of Nepali political leaders, all
-            before turning 30.
+            Award-winning entrepreneur and business leader. Country Manager at
+            Yango Nepal, serial co-founder of consumer and digital ventures, and
+            co-founder of the Nepal Center for Political Leadership, empowering
+            the next generation of Nepali leaders.
           </motion.p>
-
-          <motion.div variants={fadeUp} className="mt-8 flex flex-wrap gap-3">
+          <motion.div variants={fadeUp} className="mt-6 flex flex-wrap gap-3">
             <a
               href="#journey"
               className="group inline-flex items-center gap-2 px-6 py-3 bg-accent text-white text-sm font-medium rounded-sm hover:bg-accent/90 transition-all duration-300"
             >
               Read the journey
-              <svg
-                width="14"
-                height="14"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2.5"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                className="transition-transform duration-300 group-hover:translate-y-0.5"
-              >
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="transition-transform duration-300 group-hover:translate-y-0.5">
                 <line x1="12" y1="5" x2="12" y2="19" />
                 <polyline points="19 12 12 19 5 12" />
               </svg>
@@ -95,17 +102,65 @@ export function Hero() {
               className="group inline-flex items-center gap-2 px-6 py-3 border border-border text-text-muted text-sm font-medium rounded-sm hover:border-accent hover:text-accent transition-all duration-300"
             >
               Connect on LinkedIn
-              <svg
-                width="13"
-                height="13"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2.5"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-              >
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7 7 17 7 17 17" />
+              </svg>
+            </a>
+          </motion.div>
+        </div>
+      </motion.div>
+
+      {/* ===== DESKTOP LAYOUT (side-by-side) ===== */}
+      <motion.div
+        variants={stagger}
+        initial="hidden"
+        animate="show"
+        className="hidden lg:flex section-padding flex-1 flex-row items-center gap-16"
+      >
+        <div className="flex-1">
+          <motion.p
+            variants={fadeUp}
+            className="text-sm font-body uppercase tracking-[0.18em] text-accent font-medium mb-5"
+          >
+            Forbes 30 Under 30 Asia 2022 &middot; Entrepreneur &middot; Global
+            Shaper &middot; Yango Nepal
+          </motion.p>
+          <motion.h1
+            variants={fadeUp}
+            className="font-display text-6xl xl:text-[4.5rem] font-semibold leading-[1.06] tracking-[-0.02em] text-text max-w-2xl"
+          >
+            Building the businesses and leaders that will define Nepal&rsquo;s
+            next decade.
+          </motion.h1>
+          <motion.p
+            variants={fadeUp}
+            className="mt-6 text-[1.125rem] text-text-muted leading-[1.7] max-w-xl"
+          >
+            Award-winning entrepreneur and business leader. Country Manager at
+            Yango Nepal, serial co-founder of consumer and digital ventures, and
+            co-founder of the Nepal Center for Political Leadership, empowering
+            the next generation of Nepali leaders.
+          </motion.p>
+          <motion.div variants={fadeUp} className="mt-8 flex flex-wrap gap-3">
+            <a
+              href="#journey"
+              className="group inline-flex items-center gap-2 px-6 py-3 bg-accent text-white text-sm font-medium rounded-sm hover:bg-accent/90 transition-all duration-300"
+            >
+              Read the journey
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="transition-transform duration-300 group-hover:translate-y-0.5">
+                <line x1="12" y1="5" x2="12" y2="19" />
+                <polyline points="19 12 12 19 5 12" />
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/santoshpandeynepal/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex items-center gap-2 px-6 py-3 border border-border text-text-muted text-sm font-medium rounded-sm hover:border-accent hover:text-accent transition-all duration-300"
+            >
+              Connect on LinkedIn
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5">
                 <line x1="7" y1="17" x2="17" y2="7" />
                 <polyline points="7 7 17 7 17 17" />
               </svg>
@@ -113,10 +168,9 @@ export function Hero() {
           </motion.div>
         </div>
 
-        {/* Portrait - second on mobile, right on desktop */}
         <motion.div
           variants={fadeScale}
-          className="w-full max-w-sm mx-auto lg:mx-0 lg:w-[380px] xl:w-[440px] shrink-0 order-2 lg:order-2"
+          className="w-[380px] xl:w-[440px] shrink-0"
         >
           <div className="aspect-[3/4] rounded-md overflow-hidden shadow-2xl shadow-black/10">
             <Image

@@ -22,61 +22,65 @@ export function About() {
             variants={fadeUp}
             className="text-base sm:text-[1.0625rem] leading-[1.8] text-text"
           >
-            Santosh Pandey is an entrepreneur, political strategist, and educator
-            based in Kathmandu. He currently serves as{" "}
+            Santosh Pandey is an award-winning entrepreneur and business leader
+            with deep experience in e-commerce, retail, and technology-driven
+            platforms in Nepal. He currently serves as the{" "}
             <strong className="font-semibold">
-              Country Manager for Yango Ride in Nepal
+              Country Manager of Yango Nepal
             </strong>
-            , where he leads the local operations of the global mobility platform,
-            from partner-driver programs and government relations to brand
-            partnerships and community initiatives across the country.
+            , leading operations, market expansion, and growth strategy, with a
+            focus on building a scalable and sustainable mobility ecosystem.
           </motion.p>
 
           <motion.p
             variants={fadeUp}
             className="text-base sm:text-[1.0625rem] leading-[1.8] text-text"
           >
-            His path into business started early: at 16, he co-founded{" "}
-            <strong className="font-semibold">Change Bhaktapur</strong>, a youth
-            civic-engagement campaign, before going on to work with the{" "}
-            <strong className="font-semibold">US Embassy Youth Council Nepal</strong>{" "}
-            and <strong className="font-semibold">We Inspire Nepal</strong>. At 20,
-            he co-founded{" "}
-            <strong className="font-semibold">Offering Happiness</strong>, which grew
-            into Nepal&rsquo;s largest experiential-gifting platform, and later
-            co-founded <strong className="font-semibold">Oho Cake</strong>, one of
-            the country&rsquo;s fastest-growing cake brands. That work earned him a
-            spot on the{" "}
-            <strong className="font-semibold">Forbes 30 Under 30 Asia</strong> list
-            in 2022, and a feature in the National Geographic documentary{" "}
-            <em>Own the Room</em>.
-          </motion.p>
-
-          <motion.p
-            variants={fadeUp}
-            className="text-base sm:text-[1.0625rem] leading-[1.8] text-text"
-          >
-            Alongside his business career, Santosh has spent a decade working on
-            civic and political capacity-building in Nepal. As{" "}
+            A serial entrepreneur, Santosh has co-founded multiple consumer and
+            digital ventures. His work has been recognized with honors including{" "}
             <strong className="font-semibold">
-              Curator of the Global Shapers Community&rsquo;s Kathmandu Hub
+              Forbes 30 Under 30 Asia 2022
             </strong>{" "}
-            (a World Economic Forum initiative), he represented Nepal at{" "}
-            <strong className="font-semibold">Summer Davos in 2023</strong>. He now
-            leads the{" "}
+            (Retail & eCommerce),{" "}
             <strong className="font-semibold">
-              Nepal Center for Political Leadership
+              Global Student Entrepreneur Award Nepal 2018
             </strong>
-            , a platform built to connect aspiring young Nepali leaders with
-            experienced political figures, with a goal of helping{" "}
+            , and{" "}
             <strong className="font-semibold">
-              1,000 young people run for elected office by 2027
+              Best Startup Kathmandu 2019 at Seedstars
             </strong>
-            . He also teaches social media and digital marketing as a{" "}
+            , and is featured in the{" "}
+            <em>Own the Room</em> documentary by National Geographic.
+          </motion.p>
+
+          <motion.p
+            variants={fadeUp}
+            className="text-base sm:text-[1.0625rem] leading-[1.8] text-text"
+          >
+            He is a visiting lecturer at{" "}
             <strong className="font-semibold">
-              visiting lecturer at Tribhuvan University and Kathmandu University
+              Tribhuvan University and Kathmandu University
             </strong>
-            .
+            , an Executive Committee member at the{" "}
+            <strong className="font-semibold">
+              Nepalese Young Entrepreneurs Forum (NYEF)
+            </strong>
+            , and a former Curator of the{" "}
+            <strong className="font-semibold">
+              Global Shapers Community, Kathmandu Hub
+            </strong>
+            , an initiative of the World Economic Forum. He represented Nepal at{" "}
+            <strong className="font-semibold">Summer Davos 2023</strong>.
+          </motion.p>
+
+          <motion.p
+            variants={fadeUp}
+            className="text-base sm:text-[1.0625rem] leading-[1.8] text-text"
+          >
+            Previously, he co-founded and scaled consumer brands including{" "}
+            <strong className="font-semibold">Offering Happiness</strong> and{" "}
+            <strong className="font-semibold">Oho Cake</strong>, gaining hands-on
+            experience in brand building, marketplace growth, and operations.
           </motion.p>
         </motion.div>
 

@@ -36,6 +36,11 @@ export function Work() {
                     </span>
                   )}
                 </p>
+                {venture.period && (
+                  <p className="text-xs text-text-muted/70 mt-0.5">
+                    {venture.period}
+                  </p>
+                )}
               </div>
             </div>
 

@@ -27,7 +27,7 @@ export const recognition: RecognitionItem[] = [
   {
     title: "Global Shaper, World Economic Forum",
     year: "2022–23",
-    detail: "Kathmandu Hub Curator",
+    detail: "Kathmandu Hub, Former Curator",
   },
   {
     title: "Nepal Representative, Summer Davos",
