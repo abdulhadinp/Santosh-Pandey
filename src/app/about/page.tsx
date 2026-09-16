@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
-import { About } from "@/components/About";
+import { AboutFull } from "@/components/AboutFull";
+import { Journey } from "@/components/Journey";
+import { Teaching } from "@/components/Teaching";
 import { PageTransition } from "@/components/PageTransition";
 
 export const metadata: Metadata = {
@@ -12,7 +14,9 @@ export default function AboutPage() {
   return (
     <PageTransition>
       <div className="pt-20">
-        <About />
+        <AboutFull />
+        <Journey />
+        <Teaching />
       </div>
     </PageTransition>
   );

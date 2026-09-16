@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@plugin "@tailwindcss/typography";
 
 @font-face {
   font-family: "Fraunces";
@@ -50,7 +51,7 @@
 }
 
 html {
-  /* smooth scrolling handled by Lenis */
+  scroll-behavior: smooth;
 }
 
 body {

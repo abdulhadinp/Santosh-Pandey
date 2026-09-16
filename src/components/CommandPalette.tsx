@@ -8,12 +8,9 @@ type Item = { title: string; href: string; external?: boolean; keywords: string[
 
 const PAGES: Item[] = [
   { title: "Home", href: "/", keywords: ["home", "main", "landing"] },
-  { title: "About", href: "/about", keywords: ["about", "bio", "background"] },
-  { title: "Journey", href: "/journey", keywords: ["journey", "timeline", "career", "history"] },
-  { title: "Work & Ventures", href: "/work", keywords: ["work", "ventures", "yango", "oho", "offering"] },
-  { title: "Recognition", href: "/recognition", keywords: ["recognition", "awards", "forbes", "press"] },
-  { title: "Teaching & Speaking", href: "/teaching", keywords: ["teaching", "speaking", "lecture", "university"] },
-  { title: "Writing", href: "/writing", keywords: ["writing", "blog", "medium", "journal"] },
+  { title: "About", href: "/about", keywords: ["about", "bio", "background", "journey", "timeline", "teaching"] },
+  { title: "Work & Ventures", href: "/work", keywords: ["work", "ventures", "yango", "oho", "offering", "recognition", "awards", "forbes"] },
+  { title: "Blog", href: "/blog", keywords: ["blog", "writing", "articles", "journal", "medium"] },
   { title: "Gallery", href: "/gallery", keywords: ["gallery", "photos", "images"] },
   { title: "Contact", href: "/contact", keywords: ["contact", "email", "reach", "connect"] },
 ];

@@ -5,9 +5,8 @@ import { Nav } from "@/components/Nav";
 import { ProgressBar } from "@/components/ProgressBar";
 import { BackToTop } from "@/components/BackToTop";
 import { JsonLd } from "@/components/JsonLd";
-import { SplashScreen } from "@/components/SplashScreen";
-import { LenisProvider } from "@/components/LenisProvider";
 import { CommandPalette } from "@/components/CommandPalette";
+import { Footer } from "@/components/Footer";
 import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
@@ -64,14 +63,12 @@ export default function RootLayout({
       <body className="min-h-full antialiased">
         <JsonLd />
         <ThemeProvider>
-          <LenisProvider>
-            <SplashScreen />
-            <CommandPalette />
-            <ProgressBar />
-            <Nav />
-            <main>{children}</main>
-            <BackToTop />
-          </LenisProvider>
+          <CommandPalette />
+          <ProgressBar />
+          <Nav />
+          <main>{children}</main>
+          <Footer />
+          <BackToTop />
         </ThemeProvider>
         <Analytics />
       </body>

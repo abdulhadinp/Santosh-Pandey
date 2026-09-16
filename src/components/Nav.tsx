@@ -7,11 +7,8 @@ import { useState } from "react";
 
 const NAV_LINKS = [
   { label: "About", href: "/about" },
-  { label: "Journey", href: "/journey" },
   { label: "Work", href: "/work" },
-  { label: "Recognition", href: "/recognition" },
-  { label: "Teaching", href: "/teaching" },
-  { label: "Writing", href: "/writing" },
+  { label: "Blog", href: "/blog" },
   { label: "Gallery", href: "/gallery" },
   { label: "Contact", href: "/contact" },
 ];

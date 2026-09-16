@@ -5,10 +5,8 @@ import { socialLinks, EMAIL_PLACEHOLDER } from "@/data/social";
 import { fadeUp, stagger, viewportOnce, ease } from "@/lib/animations";
 
 export function Contact() {
-  const currentYear = new Date().getFullYear();
-
   return (
-    <footer id="contact" className="py-20 sm:py-28 section-padding">
+    <section id="contact" className="py-20 sm:py-28 section-padding">
       <motion.div
         variants={stagger(0)}
         initial="hidden"
@@ -29,7 +27,6 @@ export function Contact() {
           For partnerships, speaking, or press inquiries.
         </motion.p>
 
-        {/* Email placeholder */}
         <motion.div
           variants={fadeUp}
           className="mb-8 p-4 bg-bg-alt border border-border rounded-md"
@@ -37,7 +34,6 @@ export function Contact() {
           <p className="text-sm text-accent/70 font-mono">{EMAIL_PLACEHOLDER}</p>
         </motion.div>
 
-        {/* Social links */}
         <motion.div variants={fadeUp} className="flex flex-wrap gap-3">
           {socialLinks.map((link, i) => (
             <motion.a
@@ -69,28 +65,7 @@ export function Contact() {
             </motion.a>
           ))}
         </motion.div>
-
-        {/* TODO: Instagram / Facebook / YouTube links, client to confirm */}
       </motion.div>
-
-      {/* Footer bar */}
-      <motion.div
-        initial={{ opacity: 0 }}
-        whileInView={{ opacity: 1 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.5, delay: 0.2 }}
-        className="mt-16 pt-6 border-t border-border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3"
-      >
-        <p className="text-sm text-text-muted">
-          &copy; {currentYear} Santosh Pandey. Built with care.
-        </p>
-        <a
-          href="#"
-          className="text-sm text-text-muted hover:text-accent transition-colors duration-300"
-        >
-          Back to top &uarr;
-        </a>
-      </motion.div>
-    </footer>
+    </section>
   );
 }

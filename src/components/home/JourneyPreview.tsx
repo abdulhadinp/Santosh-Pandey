@@ -66,7 +66,7 @@ export function JourneyPreview() {
           className="mt-8"
         >
           <Link
-            href="/journey"
+            href="/about"
             className="inline-flex items-center gap-2 text-sm font-medium text-accent hover:text-accent/80 transition-colors group"
           >
             View full timeline
