@@ -10,13 +10,13 @@
 }
 
 :root {
-  --bg: #FAF8F4;
-  --bg-alt: #F2EEE8;
+  --bg: #FFFFFF;
+  --bg-alt: #F7F7F7;
   --text-primary: #1A1714;
   --text-muted: #5C5750;
   --accent: #B5231D;
   --accent-gold: #C9A24B;
-  --border: #E7E1D6;
+  --border: #E5E5E5;
   --white: #FFFFFF;
 }
 

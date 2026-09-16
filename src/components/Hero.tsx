@@ -6,7 +6,7 @@ import { AnimatedCounter } from "./AnimatedCounter";
 const STATS = [
   { label: "Forbes 30 Under 30 Asia", value: "2022" },
   { label: "Companies Co-Founded", value: "2", suffix: "" },
-  { label: "Young Leaders — Goal by 2027", value: "1,000" },
+  { label: "Young Leaders, Goal by 2027", value: "1,000" },
   { label: "Country Manager, Yango Nepal", value: "Since 2025" },
 ];
 
@@ -26,7 +26,7 @@ export function Hero() {
         >
           <div className="aspect-[3/4] bg-bg-alt border border-border rounded-sm flex items-center justify-center">
             <p className="text-text-muted text-sm text-center px-6 leading-relaxed">
-              [Portrait — Santosh Pandey]
+              [Portrait, Santosh Pandey]
               <br />
               <span className="text-xs mt-1 block">
                 Supply: professional portrait photo, min 800×1067px
@@ -68,7 +68,7 @@ export function Hero() {
           >
             Santosh Pandey leads Yango&rsquo;s ride-hailing business in Nepal,
             co-founded two of the country&rsquo;s best-known consumer brands, and is
-            training the next generation of Nepali political leaders — all before
+            training the next generation of Nepali political leaders, all before
             turning 30.
           </motion.p>
 

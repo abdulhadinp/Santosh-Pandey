@@ -55,7 +55,7 @@ export function Contact() {
           ))}
         </div>
 
-        {/* TODO: Instagram / Facebook / YouTube links — client to confirm */}
+        {/* TODO: Instagram / Facebook / YouTube links, client to confirm */}
       </motion.div>
 
       {/* Footer bar */}

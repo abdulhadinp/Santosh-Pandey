@@ -12,17 +12,17 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title:
-    "Santosh Pandey — Entrepreneur, Country Manager at Yango Nepal, Forbes 30 Under 30",
+    "Santosh Pandey | Entrepreneur, Country Manager at Yango Nepal, Forbes 30 Under 30",
   description:
-    "Santosh Pandey is a Kathmandu-based entrepreneur, political strategist and educator — Country Manager at Yango Nepal, co-founder of Offering Happiness and Oho Cake, and a Forbes 30 Under 30 Asia honoree building Nepal's next generation of leaders.",
+    "Santosh Pandey is a Kathmandu-based entrepreneur, political strategist and educator. Country Manager at Yango Nepal, co-founder of Offering Happiness and Oho Cake, and a Forbes 30 Under 30 Asia honoree building Nepal's next generation of leaders.",
   openGraph: {
     title:
-      "Santosh Pandey — Entrepreneur, Country Manager at Yango Nepal, Forbes 30 Under 30",
+      "Santosh Pandey | Entrepreneur, Country Manager at Yango Nepal, Forbes 30 Under 30",
     description:
-      "Santosh Pandey is a Kathmandu-based entrepreneur, political strategist and educator — Country Manager at Yango Nepal, co-founder of Offering Happiness and Oho Cake, and a Forbes 30 Under 30 Asia honoree building Nepal's next generation of leaders.",
+      "Santosh Pandey is a Kathmandu-based entrepreneur, political strategist and educator. Country Manager at Yango Nepal, co-founder of Offering Happiness and Oho Cake, and a Forbes 30 Under 30 Asia honoree building Nepal's next generation of leaders.",
     type: "website",
     locale: "en_US",
-    // [TODO: client to supply OG image — replace with real URL]
+    // [TODO: client to supply OG image, replace with real URL]
   },
   twitter: {
     card: "summary_large_image",

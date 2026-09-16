@@ -16,7 +16,7 @@ export const recognition: RecognitionItem[] = [
     detail: "Nepal Winner",
   },
   {
-    title: "Best Startup — Seedstars Kathmandu",
+    title: "Best Startup, Seedstars Kathmandu",
     year: "2019",
   },
   {

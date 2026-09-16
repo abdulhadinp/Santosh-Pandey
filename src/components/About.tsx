@@ -22,7 +22,7 @@ export function About() {
             <strong className="font-semibold">
               Country Manager for Yango Ride in Nepal
             </strong>
-            , where he leads the local operations of the global mobility platform —
+            , where he leads the local operations of the global mobility platform,
             from partner-driver programs and government relations to brand
             partnerships and community initiatives across the country.
           </motion.p>
@@ -69,7 +69,7 @@ export function About() {
               Nepal Center for Political Leadership
             </strong>
             , a platform built to connect aspiring young Nepali leaders with
-            experienced political figures — with a goal of helping{" "}
+            experienced political figures, with a goal of helping{" "}
             <strong className="font-semibold">
               1,000 young people run for elected office by 2027
             </strong>
@@ -105,7 +105,7 @@ export function About() {
           >
             <div className="aspect-[4/3] bg-bg-alt border border-border rounded-sm flex items-center justify-center">
               <p className="text-text-muted text-sm text-center px-4 leading-relaxed">
-                [Photo — Santosh at WEF / Davos / speaking event]
+                [Photo, Santosh at WEF / Davos / speaking event]
                 <br />
                 <span className="text-xs mt-1 block">
                   Supply: candid/event photo, min 640×480px

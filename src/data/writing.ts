@@ -7,11 +7,11 @@ export interface WritingPost {
 const MEDIUM_BASE = "https://santoshpandeynepal.medium.com";
 
 export const writingIntro =
-  "Santosh keeps a monthly journal on Medium — reflections on leadership, entrepreneurship, travel, and the work of building civic institutions in Nepal.";
+  "Santosh keeps a monthly journal on Medium, reflections on leadership, entrepreneurship, travel, and the work of building civic institutions in Nepal.";
 
 export const posts: WritingPost[] = [
   {
-    title: "July — Beginning of Leadership and Advocacy",
+    title: "July: Beginning of Leadership and Advocacy",
     date: "November 2023",
     url: MEDIUM_BASE,
   },

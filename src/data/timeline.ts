@@ -7,7 +7,7 @@ export interface TimelineEntry {
 export const timeline: TimelineEntry[] = [
   {
     year: "2013",
-    title: "Age 16 — Change Bhaktapur",
+    title: "Age 16, Change Bhaktapur",
     description:
       "Co-founded Change Bhaktapur, a youth civic-engagement campaign in Bhaktapur.",
   },
@@ -19,7 +19,7 @@ export const timeline: TimelineEntry[] = [
   },
   {
     year: "2017",
-    title: "Age 20 — Offering Happiness",
+    title: "Age 20, Offering Happiness",
     description:
       "Co-founded Offering Happiness, Nepal's largest experiential-gifting platform.",
   },
@@ -77,7 +77,7 @@ export const timeline: TimelineEntry[] = [
   },
   {
     year: "2026",
-    title: "Yango Nepal — Year One",
+    title: "Yango Nepal, Year One",
     description:
       "Yango Nepal marks one year in market; expands to Chitwan; launches Yango Delivery.",
   },
