@@ -9,6 +9,7 @@ const MEDIUM_BASE = "https://santoshpandeynepal.medium.com";
 export const writingIntro =
   "Santosh keeps a monthly journal on Medium, reflections on leadership, entrepreneurship, travel, and the work of building civic institutions in Nepal.";
 
+// [TODO: Replace MEDIUM_BASE URLs below with individual post URLs from Medium]
 export const posts: WritingPost[] = [
   {
     title: "July: Beginning of Leadership and Advocacy",

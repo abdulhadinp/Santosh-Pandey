@@ -1,23 +1,21 @@
 import { Hero } from "@/components/Hero";
-import { About } from "@/components/About";
-import { Journey } from "@/components/Journey";
-import { Work } from "@/components/Work";
-import { Recognition } from "@/components/Recognition";
-import { Teaching } from "@/components/Teaching";
-import { Writing } from "@/components/Writing";
-import { Contact } from "@/components/Contact";
+import { AboutPreview } from "@/components/home/AboutPreview";
+import { JourneyPreview } from "@/components/home/JourneyPreview";
+import { WorkPreview } from "@/components/home/WorkPreview";
+import { RecognitionStrip } from "@/components/home/RecognitionStrip";
+import { WritingPreview } from "@/components/home/WritingPreview";
+import { ContactCta } from "@/components/home/ContactCta";
 
 export default function Home() {
   return (
     <>
       <Hero />
-      <About />
-      <Journey />
-      <Work />
-      <Recognition />
-      <Teaching />
-      <Writing />
-      <Contact />
+      <AboutPreview />
+      <JourneyPreview />
+      <WorkPreview />
+      <RecognitionStrip />
+      <WritingPreview />
+      <ContactCta />
     </>
   );
 }
