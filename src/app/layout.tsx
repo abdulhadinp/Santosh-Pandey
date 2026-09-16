@@ -34,6 +34,11 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     creator: "@santoshpandey__",
   },
+  icons: {
+    icon: "/favicon-32.png",
+    apple: "/apple-icon.png",
+  },
+  manifest: "/manifest.json",
 };
 
 export default function RootLayout({
