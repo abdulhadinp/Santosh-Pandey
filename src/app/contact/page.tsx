@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Contact } from "@/components/Contact";
+import { ContactForm } from "@/components/ContactForm";
 import { PageTransition } from "@/components/PageTransition";
 
 export const metadata: Metadata = {
@@ -13,6 +14,9 @@ export default function ContactPage() {
     <PageTransition>
       <div className="pt-20">
         <Contact />
+        <div className="section-padding pb-20">
+          <ContactForm />
+        </div>
       </div>
     </PageTransition>
   );

@@ -5,6 +5,7 @@ import { Nav } from "@/components/Nav";
 import { ProgressBar } from "@/components/ProgressBar";
 import { BackToTop } from "@/components/BackToTop";
 import { JsonLd } from "@/components/JsonLd";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const inter = Inter({
@@ -39,6 +40,11 @@ export const metadata: Metadata = {
     apple: "/apple-icon.png",
   },
   manifest: "/manifest.json",
+  alternates: {
+    types: {
+      "application/rss+xml": "/feed.xml",
+    },
+  },
 };
 
 export default function RootLayout({
@@ -60,6 +66,7 @@ export default function RootLayout({
           <main>{children}</main>
           <BackToTop />
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   );
