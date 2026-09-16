@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { socialLinks, EMAIL_PLACEHOLDER } from "@/data/social";
+import { fadeUp, stagger, viewportOnce, ease } from "@/lib/animations";
 
 export function Contact() {
   const currentYear = new Date().getFullYear();
@@ -9,33 +10,46 @@ export function Contact() {
   return (
     <footer id="contact" className="py-20 sm:py-28 section-padding">
       <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: "-60px" }}
-        transition={{ duration: 0.5 }}
+        variants={stagger(0)}
+        initial="hidden"
+        whileInView="show"
+        viewport={viewportOnce}
         className="max-w-2xl"
       >
-        <h2 className="font-display text-3xl sm:text-4xl font-semibold text-text tracking-tight mb-4">
+        <motion.h2
+          variants={fadeUp}
+          className="font-display text-3xl sm:text-4xl font-semibold text-text tracking-tight mb-4"
+        >
           Get in Touch
-        </h2>
-        <p className="text-base sm:text-lg text-text-muted leading-relaxed mb-8">
+        </motion.h2>
+        <motion.p
+          variants={fadeUp}
+          className="text-base sm:text-lg text-text-muted leading-relaxed mb-8"
+        >
           For partnerships, speaking, or press inquiries.
-        </p>
+        </motion.p>
 
         {/* Email placeholder */}
-        <div className="mb-8 p-4 bg-bg-alt border border-border rounded-sm">
+        <motion.div
+          variants={fadeUp}
+          className="mb-8 p-4 bg-bg-alt border border-border rounded-md"
+        >
           <p className="text-sm text-accent/70 font-mono">{EMAIL_PLACEHOLDER}</p>
-        </div>
+        </motion.div>
 
         {/* Social links */}
-        <div className="flex flex-wrap gap-4">
-          {socialLinks.map((link) => (
-            <a
+        <motion.div variants={fadeUp} className="flex flex-wrap gap-3">
+          {socialLinks.map((link, i) => (
+            <motion.a
               key={link.label}
               href={link.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2.5 border border-border text-sm text-text-muted hover:text-text hover:border-text-muted rounded-sm transition-colors"
+              initial={{ opacity: 0, y: 10 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.4, delay: 0.3 + i * 0.08, ease }}
+              className="group inline-flex items-center gap-2 px-5 py-2.5 border border-border text-sm text-text-muted hover:text-accent hover:border-accent rounded-md transition-all duration-300"
             >
               {link.label}
               <svg
@@ -47,29 +61,36 @@ export function Contact() {
                 strokeWidth="2.5"
                 strokeLinecap="round"
                 strokeLinejoin="round"
+                className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
               >
                 <line x1="7" y1="17" x2="17" y2="7" />
                 <polyline points="7 7 17 7 17 17" />
               </svg>
-            </a>
+            </motion.a>
           ))}
-        </div>
+        </motion.div>
 
         {/* TODO: Instagram / Facebook / YouTube links, client to confirm */}
       </motion.div>
 
       {/* Footer bar */}
-      <div className="mt-16 pt-6 border-t border-border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+      <motion.div
+        initial={{ opacity: 0 }}
+        whileInView={{ opacity: 1 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.5, delay: 0.2 }}
+        className="mt-16 pt-6 border-t border-border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3"
+      >
         <p className="text-sm text-text-muted">
           &copy; {currentYear} Santosh Pandey. Built with care.
         </p>
         <a
           href="#"
-          className="text-sm text-text-muted hover:text-text transition-colors"
+          className="text-sm text-text-muted hover:text-accent transition-colors duration-300"
         >
           Back to top &uarr;
         </a>
-      </div>
+      </motion.div>
     </footer>
   );
 }

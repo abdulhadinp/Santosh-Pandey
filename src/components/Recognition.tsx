@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { SectionHeading } from "./SectionHeading";
 import { recognition, pressOutlets } from "@/data/recognition";
+import { fadeUp, fadeIn, stagger, viewportOnce, ease } from "@/lib/animations";
 
 export function Recognition() {
   return (
@@ -10,20 +11,23 @@ export function Recognition() {
       <div className="section-padding">
         <SectionHeading>Recognition</SectionHeading>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-5">
-          {recognition.map((item, i) => (
+        <motion.div
+          variants={stagger(0)}
+          initial="hidden"
+          whileInView="show"
+          viewport={viewportOnce}
+          className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-5"
+        >
+          {recognition.map((item) => (
             <motion.div
               key={item.title}
-              initial={{ opacity: 0, y: 15 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-60px" }}
-              transition={{ duration: 0.35, delay: i * 0.06 }}
-              className="border-l-[3px] border-accent pl-4 py-2"
+              variants={fadeUp}
+              className="group border-l-[3px] border-accent/30 hover:border-accent pl-5 py-3 transition-colors duration-300"
             >
-              <p className="text-xs font-body uppercase tracking-[0.12em] text-accent font-semibold">
+              <p className="text-xs font-body uppercase tracking-[0.14em] text-accent font-semibold">
                 {item.year}
               </p>
-              <h3 className="font-display text-base sm:text-lg font-semibold text-text mt-0.5 leading-snug">
+              <h3 className="font-display text-base sm:text-lg font-semibold text-text mt-1 leading-snug">
                 {item.title}
               </h3>
               {item.detail && (
@@ -31,27 +35,31 @@ export function Recognition() {
               )}
             </motion.div>
           ))}
-        </div>
+        </motion.div>
 
         {/* Press wordmark strip */}
         <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
+          variants={fadeIn}
+          initial="hidden"
+          whileInView="show"
           viewport={{ once: true, margin: "-40px" }}
-          transition={{ duration: 0.5, delay: 0.3 }}
-          className="mt-14 pt-8 border-t border-border"
+          className="mt-16 pt-8 border-t border-border"
         >
-          <p className="text-xs font-body uppercase tracking-[0.15em] text-text-muted mb-5">
+          <p className="text-xs font-body uppercase tracking-[0.18em] text-text-muted mb-6">
             As seen in
           </p>
-          <div className="flex flex-wrap items-center gap-x-8 gap-y-3">
-            {pressOutlets.map((outlet) => (
-              <span
+          <div className="flex flex-wrap items-center gap-x-10 gap-y-4">
+            {pressOutlets.map((outlet, i) => (
+              <motion.span
                 key={outlet}
-                className="font-display text-lg sm:text-xl font-semibold text-text/40 select-none"
+                initial={{ opacity: 0, y: 8 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: i * 0.08, ease }}
+                className="font-display text-lg sm:text-xl font-semibold text-text/30 hover:text-text/60 transition-colors duration-300 select-none"
               >
                 {outlet}
-              </span>
+              </motion.span>
             ))}
           </div>
         </motion.div>

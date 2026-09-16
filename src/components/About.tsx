@@ -3,20 +3,24 @@
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { SectionHeading } from "./SectionHeading";
+import { fadeUp, slideFromRight, stagger, viewportOnce } from "@/lib/animations";
 
 export function About() {
   return (
     <section id="about" className="py-20 sm:py-28 section-padding">
       <SectionHeading>About Santosh</SectionHeading>
 
-      <div className="grid lg:grid-cols-[1fr_340px] gap-12 lg:gap-20">
-        <div className="space-y-5">
+      <div className="grid lg:grid-cols-[1fr_380px] gap-12 lg:gap-16">
+        <motion.div
+          variants={stagger(0.1)}
+          initial="hidden"
+          whileInView="show"
+          viewport={viewportOnce}
+          className="space-y-6"
+        >
           <motion.p
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-60px" }}
-            transition={{ duration: 0.5 }}
-            className="text-base sm:text-lg leading-[1.75] text-text"
+            variants={fadeUp}
+            className="text-base sm:text-[1.0625rem] leading-[1.8] text-text"
           >
             Santosh Pandey is an entrepreneur, political strategist, and educator
             based in Kathmandu. He currently serves as{" "}
@@ -29,11 +33,8 @@ export function About() {
           </motion.p>
 
           <motion.p
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-60px" }}
-            transition={{ duration: 0.5, delay: 0.1 }}
-            className="text-base sm:text-lg leading-[1.75] text-text"
+            variants={fadeUp}
+            className="text-base sm:text-[1.0625rem] leading-[1.8] text-text"
           >
             His path into business started early: at 16, he co-founded{" "}
             <strong className="font-semibold">Change Bhaktapur</strong>, a youth
@@ -52,11 +53,8 @@ export function About() {
           </motion.p>
 
           <motion.p
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-60px" }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-base sm:text-lg leading-[1.75] text-text"
+            variants={fadeUp}
+            className="text-base sm:text-[1.0625rem] leading-[1.8] text-text"
           >
             Alongside his business career, Santosh has spent a decade working on
             civic and political capacity-building in Nepal. As{" "}
@@ -80,18 +78,21 @@ export function About() {
             </strong>
             .
           </motion.p>
-        </div>
+        </motion.div>
 
-        {/* Pull quote + photo placeholder */}
-        <div className="space-y-8">
+        {/* Pull quote + photo */}
+        <motion.div
+          variants={stagger(0.2)}
+          initial="hidden"
+          whileInView="show"
+          viewport={viewportOnce}
+          className="space-y-8"
+        >
           <motion.blockquote
-            initial={{ opacity: 0, x: 20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, margin: "-60px" }}
-            transition={{ duration: 0.6 }}
-            className="border-l-[3px] border-accent pl-5 py-1"
+            variants={slideFromRight}
+            className="relative border-l-[3px] border-accent pl-6 py-2"
           >
-            <p className="font-display text-xl sm:text-2xl leading-snug text-text font-medium italic">
+            <p className="font-display text-xl sm:text-[1.375rem] leading-[1.4] text-text font-medium italic">
               &ldquo;Nepal doesn&rsquo;t lack talent. We lack systems that trust
               young people early. That&rsquo;s where the real opportunity
               is.&rdquo;
@@ -99,22 +100,20 @@ export function About() {
           </motion.blockquote>
 
           <motion.div
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-60px" }}
-            transition={{ duration: 0.5, delay: 0.2 }}
+            variants={slideFromRight}
+            className="overflow-hidden rounded-md shadow-xl shadow-black/8"
           >
-            <div className="aspect-[4/3] rounded-sm overflow-hidden">
+            <div className="aspect-[4/3] overflow-hidden">
               <Image
                 src="/images/about-event.jpg"
                 alt="Santosh Pandey receiving an award at a JCI event"
                 width={1024}
                 height={683}
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
               />
             </div>
           </motion.div>
-        </div>
+        </motion.div>
       </div>
     </section>
   );
