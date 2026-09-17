@@ -4,9 +4,18 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { Gallery } from "@/components/Gallery";
 
 export const metadata: Metadata = {
-  title: "Gallery",
+  title: "Gallery | Photos from Events, Speaking & Ventures",
   description:
-    "Photos from Santosh Pandey's entrepreneurial journey, speaking engagements, Yango Nepal events, and civic leadership work.",
+    "Photos from Santosh Pandey's entrepreneurial journey: Yango Nepal events, JCI conferences, NYEF panels, FNCCI meetings, speaking engagements at universities, and leadership forums in Nepal.",
+  alternates: {
+    canonical: "/gallery",
+  },
+  openGraph: {
+    title: "Santosh Pandey Photo Gallery",
+    description:
+      "Moments from speaking engagements, Yango Nepal events, civic leadership, and entrepreneurship across Nepal.",
+    url: "/gallery",
+  },
 };
 
 export default function GalleryPage() {

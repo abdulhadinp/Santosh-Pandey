@@ -22,13 +22,24 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: post.title,
     description: post.description,
+    keywords: [...post.tags, "Santosh Pandey", "Nepal", "entrepreneurship"],
+    alternates: {
+      canonical: `/blog/${slug}`,
+    },
     openGraph: {
-      title: post.title,
+      title: `${post.title} | Santosh Pandey`,
       description: post.description,
       type: "article",
       publishedTime: post.date,
       authors: ["Santosh Pandey"],
       tags: post.tags,
+      url: `/blog/${slug}`,
+    },
+    twitter: {
+      card: "summary",
+      title: post.title,
+      description: post.description,
+      creator: "@santoshpandey__",
     },
   };
 }

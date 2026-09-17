@@ -5,9 +5,18 @@ import { PageTransition } from "@/components/PageTransition";
 import { SectionHeading } from "@/components/SectionHeading";
 
 export const metadata: Metadata = {
-  title: "Blog",
+  title: "Blog | Insights on Leadership, Entrepreneurship & Nepal",
   description:
-    "Reflections on leadership, entrepreneurship, travel, and building civic institutions in Nepal. Santosh Pandey's journal.",
+    "Articles and reflections by Santosh Pandey on leadership, entrepreneurship, mobility, civic engagement, and building institutions in Nepal. Insights from a Forbes 30 Under 30 entrepreneur and Yango Nepal Country Manager.",
+  alternates: {
+    canonical: "/blog",
+  },
+  openGraph: {
+    title: "Santosh Pandey's Blog | Leadership & Entrepreneurship in Nepal",
+    description:
+      "Reflections on leading Yango Nepal, building ventures, civic leadership, and the work of empowering Nepal's next generation.",
+    url: "/blog",
+  },
 };
 
 export default function BlogPage() {

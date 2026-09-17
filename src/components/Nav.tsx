@@ -91,6 +91,17 @@ export function Nav() {
             <div className="w-px h-5 bg-border mx-2" />
 
             <button
+              onClick={() => window.dispatchEvent(new Event("open-search"))}
+              className="p-2 rounded-lg text-text-muted hover:text-text hover:bg-bg-alt transition-all duration-200"
+              aria-label="Search"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+            </button>
+
+            <button
               onClick={toggle}
               className="p-2 rounded-lg text-text-muted hover:text-text hover:bg-bg-alt transition-all duration-200"
               aria-label={`Switch to ${theme === "light" ? "dark" : "light"} mode`}
@@ -117,6 +128,16 @@ export function Nav() {
 
           {/* Mobile buttons */}
           <div className="flex md:hidden items-center gap-1">
+            <button
+              onClick={() => window.dispatchEvent(new Event("open-search"))}
+              className="p-2.5 rounded-lg text-text-muted hover:text-text hover:bg-bg-alt transition-all duration-200"
+              aria-label="Search"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+            </button>
             <button
               onClick={toggle}
               className="p-2.5 rounded-lg text-text-muted hover:text-text hover:bg-bg-alt transition-all duration-200"

@@ -16,26 +16,56 @@ const inter = Inter({
   display: "swap",
 });
 
+const BASE_URL = "https://santoshpandey.com.np";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(BASE_URL),
   title: {
     default:
-      "Santosh Pandey | Forbes 30 Under 30 Asia 2022 | Entrepreneur | Yango Nepal",
+      "Santosh Pandey | Forbes 30 Under 30 Asia | Country Manager Yango Nepal | Entrepreneur",
     template: "%s | Santosh Pandey",
   },
   description:
-    "Santosh Pandey is an award-winning entrepreneur and business leader. Country Manager at Yango Nepal, co-founder of Offering Happiness and Oho Cake, Forbes 30 Under 30 Asia 2022 honoree, and co-founder of the Nepal Center for Political Leadership.",
+    "Santosh Pandey is a Forbes 30 Under 30 Asia 2022 entrepreneur and Country Manager at Yango Nepal. Co-founder of Offering Happiness, Oho Cake, and Nepal Center for Political Leadership. Based in Kathmandu, Nepal.",
+  keywords: [
+    "Santosh Pandey",
+    "Santosh Pandey Nepal",
+    "Forbes 30 Under 30 Asia",
+    "Forbes 30 Under 30 Nepal",
+    "Yango Nepal",
+    "Yango Nepal Country Manager",
+    "Offering Happiness Nepal",
+    "Oho Cake Nepal",
+    "Nepal Center for Political Leadership",
+    "Nepali entrepreneur",
+    "Nepal startup founder",
+    "young entrepreneur Nepal",
+    "Kathmandu entrepreneur",
+    "Global Shapers Kathmandu",
+    "World Economic Forum Nepal",
+    "Seedstars Nepal",
+    "ride hailing Nepal",
+    "Nepal business leader",
+  ],
+  authors: [{ name: "Santosh Pandey", url: BASE_URL }],
+  creator: "Santosh Pandey",
   openGraph: {
     title:
-      "Santosh Pandey | Forbes 30 Under 30 Asia 2022 | Entrepreneur | Yango Nepal",
+      "Santosh Pandey | Forbes 30 Under 30 Asia | Entrepreneur & Business Leader",
     description:
-      "Santosh Pandey is an award-winning entrepreneur and business leader. Country Manager at Yango Nepal, co-founder of Offering Happiness and Oho Cake, Forbes 30 Under 30 Asia 2022 honoree, and co-founder of the Nepal Center for Political Leadership.",
+      "Forbes 30 Under 30 Asia 2022 entrepreneur. Country Manager at Yango Nepal. Co-founder of Offering Happiness, Oho Cake, and Nepal Center for Political Leadership.",
     type: "website",
     locale: "en_US",
-    // [TODO: client to supply OG image, replace with real URL]
+    url: BASE_URL,
+    siteName: "Santosh Pandey",
   },
   twitter: {
     card: "summary_large_image",
     creator: "@santoshpandey__",
+    site: "@santoshpandey__",
+    title: "Santosh Pandey | Forbes 30 Under 30 Asia | Entrepreneur",
+    description:
+      "Forbes 30 Under 30 Asia 2022. Country Manager at Yango Nepal. Building businesses and leaders that will define Nepal's next decade.",
   },
   icons: {
     icon: "/favicon-32.png",
@@ -43,9 +73,25 @@ export const metadata: Metadata = {
   },
   manifest: "/manifest.json",
   alternates: {
+    canonical: BASE_URL,
     types: {
       "application/rss+xml": "/feed.xml",
     },
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  verification: {
+    // [TODO: Add Google Search Console verification code]
+    // google: "your-verification-code",
   },
 };
 
