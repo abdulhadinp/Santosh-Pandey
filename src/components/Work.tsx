@@ -48,10 +48,19 @@ export function Work() {
               {venture.description}
             </p>
 
-            {venture.linkPlaceholder && (
-              <p className="mt-4 text-xs text-accent/50 font-mono">
-                {venture.linkPlaceholder}
-              </p>
+            {venture.link && (
+              <a
+                href={venture.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 mt-4 text-sm font-medium text-accent hover:text-accent/80 transition-colors"
+              >
+                Visit
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </a>
             )}
 
             <div className="absolute inset-x-0 bottom-0 h-[2px] bg-accent scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left rounded-full" />
