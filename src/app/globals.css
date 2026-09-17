@@ -22,14 +22,14 @@
 }
 
 .dark {
-  --bg: #12100D;
-  --bg-alt: #1C1915;
-  --text-primary: #F0EDE8;
-  --text-muted: #9C9690;
-  --accent: #D4453F;
-  --accent-gold: #D4B05E;
-  --border: #2C2822;
-  --white: #1C1915;
+  --bg: #0B0F1A;
+  --bg-alt: #111827;
+  --text-primary: #F1F5F9;
+  --text-muted: #94A3B8;
+  --accent: #EF4444;
+  --accent-gold: #FBBF24;
+  --border: #1E293B;
+  --white: #111827;
 }
 
 @theme inline {
