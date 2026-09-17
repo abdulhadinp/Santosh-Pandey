@@ -6,7 +6,7 @@ import { fadeUp, stagger, viewportOnce, ease } from "@/lib/animations";
 
 export function Contact() {
   return (
-    <section id="contact" className="py-20 sm:py-28 section-padding">
+    <section id="contact" className="pt-12 sm:pt-16 pb-20 sm:pb-28 section-padding">
       <motion.div
         variants={stagger(0)}
         initial="hidden"

@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <PageTransition>
-      <div className="pt-20">
+      <div className="pt-16">
         <Contact />
         <div className="section-padding pb-20">
           <ContactForm />

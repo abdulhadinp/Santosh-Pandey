@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <PageTransition>
-      <div className="pt-20">
+      <div className="pt-16">
         <AboutFull />
         <Journey />
         <Teaching />

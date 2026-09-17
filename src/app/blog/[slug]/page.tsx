@@ -52,8 +52,8 @@ export default async function BlogPostPage({ params }: Props) {
 
   return (
     <PageTransition>
-      <div className="pt-20">
-        <article className="py-20 sm:py-28 section-padding">
+      <div className="pt-16">
+        <article className="pt-12 sm:pt-16 pb-20 sm:pb-28 section-padding">
           <div className="max-w-3xl">
             <Link
               href="/blog"

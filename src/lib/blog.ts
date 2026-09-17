@@ -46,6 +46,13 @@ export function getAllPosts(): BlogPost[] {
   );
 }
 
+export function getAllTags(): string[] {
+  const posts = getAllPosts();
+  const tagSet = new Set<string>();
+  posts.forEach((post) => post.tags.forEach((tag) => tagSet.add(tag)));
+  return Array.from(tagSet).sort();
+}
+
 export function getPostBySlug(slug: string): BlogPost | null {
   if (/[\/\\]|\.\./.test(slug)) return null;
 

@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 export default function WorkPage() {
   return (
     <PageTransition>
-      <div className="pt-20">
+      <div className="pt-16">
         <Work />
         <Recognition />
         <section className="py-20 sm:py-28 section-padding">

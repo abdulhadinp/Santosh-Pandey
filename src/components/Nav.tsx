@@ -250,12 +250,8 @@ export function Nav() {
                 className="absolute bottom-10 left-8 right-8"
               >
                 <div className="flex items-center justify-between border-t border-border pt-6">
-                  <p className="text-xs text-text-muted">
-                    Press{" "}
-                    <kbd className="px-1.5 py-0.5 bg-bg-alt border border-border rounded text-[10px]">
-                      &#8984;K
-                    </kbd>{" "}
-                    to search
+                  <p className="text-xs text-text-muted italic">
+                    Made in Nepal, for Nepal.
                   </p>
                   <div className="flex items-center gap-4">
                     <a
