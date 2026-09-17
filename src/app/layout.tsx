@@ -106,6 +106,15 @@ export default function RootLayout({
       className={`${inter.variable} h-full`}
       suppressHydrationWarning
     >
+      <head>
+        <link rel="me" href="https://www.linkedin.com/in/santoshpandeynepal/" />
+        <link rel="me" href="https://x.com/santoshpandey__" />
+        <link rel="me" href="https://santoshpandeynepal.medium.com/" />
+        <meta name="theme-color" content="#B5231D" />
+        <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+      </head>
       <body className="min-h-full antialiased">
         <JsonLd />
         <ThemeProvider>
