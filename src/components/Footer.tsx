@@ -91,12 +91,8 @@ export function Footer() {
           <p className="text-xs text-text-muted">
             &copy; {currentYear} Santosh Pandey. All rights reserved.
           </p>
-          <p className="text-xs text-text-muted/60">
-            Press{" "}
-            <kbd className="px-1.5 py-0.5 bg-surface border border-border rounded text-[10px] shadow-[0_1px_0_1px_var(--border)]">
-              &#8984;K
-            </kbd>{" "}
-            to navigate
+          <p className="text-xs text-text-muted/60 italic">
+            Made in Nepal, for Nepal.
           </p>
         </div>
       </div>
