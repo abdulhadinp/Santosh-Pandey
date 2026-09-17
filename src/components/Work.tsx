@@ -7,7 +7,7 @@ import { scaleIn, stagger, viewportOnce } from "@/lib/animations";
 
 export function Work() {
   return (
-    <section id="work" className="pt-12 sm:pt-16 pb-20 sm:pb-28 section-padding">
+    <section id="work" className="pt-6 sm:pt-8 pb-20 sm:pb-28 section-padding">
       <SectionHeading>What He&rsquo;s Built</SectionHeading>
 
       <motion.div

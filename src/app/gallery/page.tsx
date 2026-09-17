@@ -22,7 +22,7 @@ export default function GalleryPage() {
   return (
     <PageTransition>
       <div className="pt-16">
-        <section className="pt-12 sm:pt-16 pb-20 sm:pb-28 section-padding">
+        <section className="pt-6 sm:pt-8 pb-20 sm:pb-28 section-padding">
           <SectionHeading>Gallery</SectionHeading>
           <p className="text-base sm:text-lg text-text-muted leading-relaxed max-w-2xl mb-10">
             Moments from the journey: speaking engagements, Yango Nepal events,

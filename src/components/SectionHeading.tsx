@@ -11,7 +11,7 @@ export function SectionHeading({
   id?: string;
 }) {
   return (
-    <div className="mb-12">
+    <div className="mb-8">
       <motion.div
         initial={{ scaleX: 0 }}
         whileInView={{ scaleX: 1 }}
