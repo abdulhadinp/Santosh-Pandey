@@ -232,7 +232,7 @@ export function Nav() {
                   <p className="text-xs text-text-muted">
                     Press{" "}
                     <kbd className="px-1.5 py-0.5 bg-bg-alt border border-border rounded text-[10px]">
-                      &8984;K
+                      &#8984;K
                     </kbd>{" "}
                     to search
                   </p>

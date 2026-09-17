@@ -78,7 +78,7 @@ export function Footer() {
           <p className="text-xs text-text-muted/60">
             Press{" "}
             <kbd className="px-1.5 py-0.5 bg-surface border border-border rounded text-[10px]">
-              &8984;K
+              &#8984;K
             </kbd>{" "}
             to navigate
           </p>

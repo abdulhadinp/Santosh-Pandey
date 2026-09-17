@@ -56,8 +56,15 @@ export function CommandPalette() {
       }
       if (e.key === "Escape") setOpen(false);
     }
+    function onOpenSearch() {
+      setOpen(true);
+    }
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    window.addEventListener("open-search", onOpenSearch);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      window.removeEventListener("open-search", onOpenSearch);
+    };
   }, []);
 
   useEffect(() => {
@@ -192,7 +199,7 @@ export function CommandPalette() {
               </div>
               <span className="flex items-center gap-1">
                 <kbd className="px-1.5 py-0.5 bg-surface border border-border rounded text-[10px]">
-                  &8984;
+                  &#8984;
                 </kbd>
                 K to toggle
               </span>
