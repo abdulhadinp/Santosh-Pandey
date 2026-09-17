@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { socialLinks, EMAIL_PLACEHOLDER } from "@/data/social";
+import { socialLinks, EMAIL } from "@/data/social";
 import { fadeUp, stagger, viewportOnce, ease } from "@/lib/animations";
 
 export function Contact() {
@@ -27,12 +27,17 @@ export function Contact() {
           For partnerships, speaking, or press inquiries.
         </motion.p>
 
-        <motion.div
+        <motion.a
           variants={fadeUp}
-          className="mb-8 p-4 bg-bg-alt border border-border rounded-md"
+          href={`mailto:${EMAIL}`}
+          className="inline-flex items-center gap-2 mb-8 text-base sm:text-lg font-medium text-accent hover:text-accent/80 transition-colors"
         >
-          <p className="text-sm text-accent/70 font-mono">{EMAIL_PLACEHOLDER}</p>
-        </motion.div>
+          {EMAIL}
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+        </motion.a>
 
         <motion.div variants={fadeUp} className="flex flex-wrap gap-3">
           {socialLinks.map((link, i) => (

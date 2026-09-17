@@ -67,17 +67,6 @@ export default function BlogPage() {
               ))}
             </div>
           )}
-
-          <div className="mt-12 p-5 bg-bg-alt border border-border rounded-md">
-            <p className="text-sm font-medium text-text mb-1">
-              Adding a new blog post
-            </p>
-            <p className="text-sm text-text-muted leading-relaxed">
-              Create a new <code className="px-1.5 py-0.5 bg-surface border border-border rounded text-xs">.md</code> file
-              in the <code className="px-1.5 py-0.5 bg-surface border border-border rounded text-xs">content/blog/</code> directory
-              with frontmatter (title, description, date, tags) and your content in Markdown. It will appear here automatically.
-            </p>
-          </div>
         </section>
       </div>
     </PageTransition>

@@ -4,7 +4,7 @@ export interface SocialLink {
   placeholder?: boolean;
 }
 
-export const EMAIL_PLACEHOLDER = "[TODO: client to supply email address]";
+export const EMAIL = "syodeen@gmail.com";
 
 export const socialLinks: SocialLink[] = [
   {

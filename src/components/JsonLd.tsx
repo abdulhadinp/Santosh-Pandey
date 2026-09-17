@@ -4,7 +4,8 @@ export function JsonLd() {
     "@type": "Person",
     name: "Santosh Pandey",
     jobTitle: "Country Manager at Yango Nepal",
-    url: "[TODO: replace with actual domain]",
+    email: "syodeen@gmail.com",
+    url: "https://santoshpandey.com.np",
     sameAs: [
       "https://www.linkedin.com/in/santoshpandeynepal/",
       "https://santoshpandeynepal.medium.com/",
