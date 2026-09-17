@@ -22,7 +22,7 @@ export function AboutFull() {
           <div className="overflow-hidden rounded-md shadow-xl shadow-black/8">
             <div className="aspect-[4/5] sm:aspect-[3/4] overflow-hidden">
               <Image
-                src="/images/portrait.jpg"
+                src="/images/portrait.webp"
                 alt="Santosh Pandey"
                 width={800}
                 height={1000}
@@ -34,7 +34,7 @@ export function AboutFull() {
           <div className="overflow-hidden rounded-md shadow-xl shadow-black/8">
             <div className="aspect-[4/5] sm:aspect-[3/4] overflow-hidden">
               <Image
-                src="/images/about-event.jpg"
+                src="/images/about-event.webp"
                 alt="Santosh Pandey receiving an award at a JCI event"
                 width={800}
                 height={1000}

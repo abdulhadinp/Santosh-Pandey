@@ -63,7 +63,7 @@ export function Hero() {
         <motion.div variants={fadeScale} className="w-full max-w-sm mx-auto">
           <div className="aspect-[3/4] rounded-md overflow-hidden shadow-2xl shadow-black/10">
             <Image
-              src="/images/portrait.jpg"
+              src="/images/portrait.webp"
               alt="Santosh Pandey speaking on stage"
               width={880}
               height={1173}
@@ -174,7 +174,7 @@ export function Hero() {
         >
           <div className="aspect-[3/4] rounded-md overflow-hidden shadow-2xl shadow-black/10">
             <Image
-              src="/images/portrait.jpg"
+              src="/images/portrait.webp"
               alt="Santosh Pandey speaking on stage"
               width={880}
               height={1173}

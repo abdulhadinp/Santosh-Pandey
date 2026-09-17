@@ -109,7 +109,7 @@ export function About() {
           >
             <div className="aspect-[4/3] overflow-hidden">
               <Image
-                src="/images/about-event.jpg"
+                src="/images/about-event.webp"
                 alt="Santosh Pandey receiving an award at a JCI event"
                 width={1024}
                 height={683}

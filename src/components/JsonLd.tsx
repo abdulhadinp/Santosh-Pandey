@@ -9,7 +9,7 @@ export function JsonLd() {
     jobTitle: "Country Manager",
     email: "syodeen@gmail.com",
     url: "https://santoshpandey.com.np",
-    image: "https://santoshpandey.com.np/images/portrait.jpg",
+    image: "https://santoshpandey.com.np/images/portrait.webp",
     sameAs: [
       "https://www.linkedin.com/in/santoshpandeynepal/",
       "https://santoshpandeynepal.medium.com/",
