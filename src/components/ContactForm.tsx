@@ -6,6 +6,43 @@ import { fadeUp, viewportOnce } from "@/lib/animations";
 
 export function ContactForm() {
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState("");
+
+  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    setSending(true);
+    setError("");
+
+    const form = e.currentTarget;
+    const formData = new FormData(form);
+    const data = Object.fromEntries(formData.entries());
+
+    try {
+      const res = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          access_key: process.env.NEXT_PUBLIC_WEB3FORMS_KEY,
+          subject: `New message from ${data.name} — santoshpandey.com.np`,
+          from_name: data.name,
+          ...data,
+        }),
+      });
+
+      const result = await res.json();
+
+      if (result.success) {
+        setSubmitted(true);
+      } else {
+        setError("Something went wrong. Please try again.");
+      }
+    } catch {
+      setError("Could not send message. Please try again later.");
+    } finally {
+      setSending(false);
+    }
+  }
 
   return (
     <motion.div
@@ -35,12 +72,10 @@ export function ContactForm() {
       ) : (
         <motion.form
           variants={fadeUp}
-          onSubmit={(e) => {
-            e.preventDefault();
-            setSubmitted(true);
-          }}
+          onSubmit={handleSubmit}
           className="space-y-5"
         >
+          <input type="hidden" name="botcheck" />
           <div>
             <label
               htmlFor="name"
@@ -89,11 +124,17 @@ export function ContactForm() {
               placeholder="Partnership, speaking, press inquiry..."
             />
           </div>
+
+          {error && (
+            <p className="text-sm text-red-500">{error}</p>
+          )}
+
           <button
             type="submit"
-            className="inline-flex items-center gap-2 px-7 py-3 bg-accent text-white text-sm font-medium rounded-lg hover:bg-accent/90 hover:shadow-lg hover:shadow-accent/20 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300"
+            disabled={sending}
+            className="inline-flex items-center gap-2 px-7 py-3 bg-accent text-white text-sm font-medium rounded-lg hover:bg-accent/90 hover:shadow-lg hover:shadow-accent/20 hover:-translate-y-0.5 active:translate-y-0 disabled:opacity-60 disabled:pointer-events-none transition-all duration-300"
           >
-            Send Message
+            {sending ? "Sending..." : "Send Message"}
             <svg
               width="14"
               height="14"
@@ -108,9 +149,6 @@ export function ContactForm() {
               <polygon points="22 2 15 22 11 13 2 9 22 2" />
             </svg>
           </button>
-          <p className="text-xs text-text-muted/60">
-            [TODO: Connect to email service (Formspree/Resend) for actual delivery]
-          </p>
         </motion.form>
       )}
     </motion.div>
