@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { AboutFull } from "@/components/AboutFull";
 import { Journey } from "@/components/Journey";
+import { Media } from "@/components/Media";
 import { Teaching } from "@/components/Teaching";
 import { PageTransition } from "@/components/PageTransition";
 
@@ -25,6 +26,7 @@ export default function AboutPage() {
       <div className="pt-16">
         <AboutFull />
         <Journey />
+        <Media />
         <Teaching />
       </div>
     </PageTransition>
