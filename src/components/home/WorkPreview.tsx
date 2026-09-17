@@ -22,7 +22,7 @@ export function WorkPreview() {
           <motion.article
             key={venture.name}
             variants={scaleIn}
-            className="group relative border border-border rounded-md p-6 sm:p-8 bg-surface hover:border-accent/40 hover:shadow-lg hover:shadow-accent/5 transition-all duration-400"
+            className="group relative border border-border rounded-lg p-6 sm:p-8 bg-surface card-shadow hover:card-shadow-hover hover:-translate-y-1 hover:border-accent/30 transition-all duration-500"
           >
             <div className="mb-3">
               <h3 className="font-display text-xl font-semibold text-text leading-snug group-hover:text-accent transition-colors duration-300">

@@ -42,7 +42,7 @@ export function ContactCta() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: 0.3 + i * 0.08, ease }}
-                className="group inline-flex items-center gap-2 px-5 py-2.5 border border-border text-sm text-text-muted hover:text-accent hover:border-accent rounded-md transition-all duration-300"
+                className="group inline-flex items-center gap-2 px-5 py-2.5 border border-border bg-surface text-sm text-text-muted hover:text-accent hover:border-accent/40 hover:shadow-md hover:-translate-y-0.5 rounded-lg transition-all duration-300"
               >
                 {link.label}
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5">

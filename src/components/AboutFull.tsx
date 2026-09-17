@@ -19,7 +19,7 @@ export function AboutFull() {
         className="mb-12"
       >
         <div className="grid md:grid-cols-2 gap-6 lg:gap-8">
-          <div className="overflow-hidden rounded-md shadow-xl shadow-black/8">
+          <div className="overflow-hidden rounded-lg shadow-xl shadow-black/10 hover:shadow-2xl hover:shadow-black/15 transition-shadow duration-500">
             <div className="aspect-[4/5] sm:aspect-[3/4] overflow-hidden">
               <Image
                 src="/images/portrait.webp"
@@ -31,7 +31,7 @@ export function AboutFull() {
               />
             </div>
           </div>
-          <div className="overflow-hidden rounded-md shadow-xl shadow-black/8">
+          <div className="overflow-hidden rounded-lg shadow-xl shadow-black/10 hover:shadow-2xl hover:shadow-black/15 transition-shadow duration-500">
             <div className="aspect-[4/5] sm:aspect-[3/4] overflow-hidden">
               <Image
                 src="/images/about-event.webp"

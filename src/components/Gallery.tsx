@@ -18,7 +18,7 @@ export function Gallery() {
         <motion.figure
           key={img.caption}
           variants={scaleIn}
-          className="group relative overflow-hidden rounded-md"
+          className="group relative overflow-hidden rounded-lg card-shadow hover:card-shadow-hover hover:-translate-y-1 transition-all duration-500"
         >
           {img.placeholder || !img.src ? (
             <div className="aspect-[4/3] bg-bg-alt border border-border flex items-center justify-center p-4">
@@ -38,17 +38,17 @@ export function Gallery() {
                 alt={img.alt}
                 fill
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                className="object-cover transition-transform duration-500 group-hover:scale-105"
+                className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.06]"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-black/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
             </div>
           )}
-          <figcaption className="p-3 sm:p-4 bg-surface border border-t-0 border-border rounded-b-md">
-            <p className="text-sm font-medium text-text leading-snug">
+          <figcaption className="p-3.5 sm:p-4 bg-surface border border-t-0 border-border/60 rounded-b-lg">
+            <p className="text-sm font-semibold text-text leading-snug">
               {img.caption}
             </p>
             {img.description && (
-              <p className="text-xs text-text-muted mt-1 leading-relaxed">
+              <p className="text-xs text-text-muted mt-1.5 leading-relaxed">
                 {img.description}
               </p>
             )}

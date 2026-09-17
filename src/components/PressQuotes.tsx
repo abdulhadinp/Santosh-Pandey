@@ -21,12 +21,15 @@ export function PressQuotes() {
           <motion.blockquote
             key={item.date + item.source}
             variants={fadeUp}
-            className="border-l-[3px] border-accent/30 hover:border-accent pl-5 py-3 transition-colors duration-300"
+            className="group relative bg-surface border border-border/60 hover:border-accent/30 rounded-lg p-5 sm:p-6 card-shadow hover:card-shadow-hover hover:-translate-y-0.5 transition-all duration-500"
           >
-            <p className="text-base leading-relaxed text-text italic">
-              &ldquo;{item.quote}&rdquo;
+            <div className="absolute top-4 left-5 text-accent/15 font-display text-5xl leading-none select-none">
+              &ldquo;
+            </div>
+            <p className="relative text-base leading-relaxed text-text italic pt-4">
+              {item.quote}
             </p>
-            <footer className="mt-3">
+            <footer className="mt-4 pt-3 border-t border-border/40">
               <p className="text-sm font-medium text-text-muted">
                 {item.context}
               </p>

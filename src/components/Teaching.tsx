@@ -15,13 +15,13 @@ export function Teaching() {
         initial="hidden"
         whileInView="show"
         viewport={viewportOnce}
-        className="space-y-0 divide-y divide-border"
+        className="space-y-0 divide-y divide-border/70"
       >
         {teaching.map((item) => (
           <motion.div
             key={item.organization}
             variants={fadeUp}
-            className="group py-5 sm:py-6 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-6 hover:bg-bg-alt/50 -mx-4 px-4 rounded-md transition-colors duration-300"
+            className="group py-5 sm:py-6 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-6 hover:bg-surface -mx-4 px-4 rounded-lg transition-all duration-400"
           >
             <p className="text-sm font-semibold text-accent uppercase tracking-wide sm:w-52 shrink-0">
               {item.role}

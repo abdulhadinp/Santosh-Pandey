@@ -80,7 +80,7 @@ export function AboutPreview() {
 
           <motion.div
             variants={slideFromRight}
-            className="overflow-hidden rounded-md shadow-xl shadow-black/8"
+            className="overflow-hidden rounded-lg shadow-xl shadow-black/10 hover:shadow-2xl hover:shadow-black/15 transition-shadow duration-500"
           >
             <div className="aspect-[4/3] overflow-hidden">
               <Image

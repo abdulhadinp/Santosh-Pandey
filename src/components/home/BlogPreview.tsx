@@ -2,8 +2,6 @@ import Link from "next/link";
 import { getAllPosts } from "@/lib/blog";
 import { SectionHeading } from "../SectionHeading";
 
-const EASE = [0.22, 1, 0.36, 1] as [number, number, number, number];
-
 export function BlogPreview() {
   const posts = getAllPosts().slice(0, 4);
 
@@ -18,19 +16,19 @@ export function BlogPreview() {
         building civic institutions in Nepal.
       </p>
 
-      <div className="space-y-0 divide-y divide-border">
+      <div className="space-y-0">
         {posts.map((post) => (
           <Link
             key={post.slug}
             href={`/blog/${post.slug}`}
-            className="group flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 sm:gap-6 py-4 sm:py-5 hover:bg-bg-alt/50 -mx-4 px-4 rounded-md transition-all duration-300"
+            className="group flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 sm:gap-6 py-4 sm:py-5 -mx-4 px-4 border-b border-border/50 first:border-t hover:bg-surface rounded-lg hover:-translate-y-0.5 transition-all duration-400"
           >
             <h3 className="text-base font-display font-medium text-text group-hover:text-accent transition-colors duration-300 leading-snug">
               {post.title}
             </h3>
             <div className="flex items-center gap-3 shrink-0">
               <span className="text-sm text-text-muted">{post.date}</span>
-              <span className="text-xs text-text-muted/60">
+              <span className="text-xs text-text-muted/50 bg-bg-alt px-2 py-0.5 rounded">
                 {post.readTime}
               </span>
             </div>

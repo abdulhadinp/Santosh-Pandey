@@ -25,7 +25,7 @@ export function ContactForm() {
         <motion.div
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
-          className="p-6 bg-accent/5 border border-accent/20 rounded-md"
+          className="p-6 bg-accent/5 border border-accent/20 rounded-lg card-shadow"
         >
           <p className="text-text font-medium">Thank you for reaching out.</p>
           <p className="text-sm text-text-muted mt-1">
@@ -37,16 +37,14 @@ export function ContactForm() {
           variants={fadeUp}
           onSubmit={(e) => {
             e.preventDefault();
-            // [TODO: Connect to Formspree, Resend, or email service]
-            // For now, just show the success state
             setSubmitted(true);
           }}
-          className="space-y-4"
+          className="space-y-5"
         >
           <div>
             <label
               htmlFor="name"
-              className="block text-sm font-medium text-text mb-1.5"
+              className="block text-sm font-medium text-text mb-2"
             >
               Name
             </label>
@@ -55,14 +53,14 @@ export function ContactForm() {
               id="name"
               name="name"
               required
-              className="w-full px-4 py-2.5 bg-surface border border-border rounded-md text-sm text-text placeholder:text-text-muted/50 focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent/20 transition-colors"
+              className="w-full px-4 py-3 bg-surface border border-border rounded-lg text-sm text-text placeholder:text-text-muted/40 focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent/10 focus:shadow-[0_0_0_3px_rgba(181,35,29,0.06)] transition-all duration-300"
               placeholder="Your name"
             />
           </div>
           <div>
             <label
               htmlFor="email"
-              className="block text-sm font-medium text-text mb-1.5"
+              className="block text-sm font-medium text-text mb-2"
             >
               Email
             </label>
@@ -71,14 +69,14 @@ export function ContactForm() {
               id="email"
               name="email"
               required
-              className="w-full px-4 py-2.5 bg-surface border border-border rounded-md text-sm text-text placeholder:text-text-muted/50 focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent/20 transition-colors"
+              className="w-full px-4 py-3 bg-surface border border-border rounded-lg text-sm text-text placeholder:text-text-muted/40 focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent/10 focus:shadow-[0_0_0_3px_rgba(181,35,29,0.06)] transition-all duration-300"
               placeholder="you@example.com"
             />
           </div>
           <div>
             <label
               htmlFor="message"
-              className="block text-sm font-medium text-text mb-1.5"
+              className="block text-sm font-medium text-text mb-2"
             >
               Message
             </label>
@@ -87,13 +85,13 @@ export function ContactForm() {
               name="message"
               rows={4}
               required
-              className="w-full px-4 py-2.5 bg-surface border border-border rounded-md text-sm text-text placeholder:text-text-muted/50 focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent/20 transition-colors resize-none"
+              className="w-full px-4 py-3 bg-surface border border-border rounded-lg text-sm text-text placeholder:text-text-muted/40 focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent/10 focus:shadow-[0_0_0_3px_rgba(181,35,29,0.06)] transition-all duration-300 resize-none"
               placeholder="Partnership, speaking, press inquiry..."
             />
           </div>
           <button
             type="submit"
-            className="inline-flex items-center gap-2 px-6 py-3 bg-accent text-white text-sm font-medium rounded-sm hover:bg-accent/90 transition-colors"
+            className="inline-flex items-center gap-2 px-7 py-3 bg-accent text-white text-sm font-medium rounded-lg hover:bg-accent/90 hover:shadow-lg hover:shadow-accent/20 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300"
           >
             Send Message
             <svg

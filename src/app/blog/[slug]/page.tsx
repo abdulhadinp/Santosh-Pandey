@@ -57,7 +57,7 @@ export default async function BlogPostPage({ params }: Props) {
           <div className="max-w-3xl">
             <Link
               href="/blog"
-              className="inline-flex items-center gap-2 text-sm font-medium text-accent hover:text-accent/80 transition-colors mb-8"
+              className="group inline-flex items-center gap-2 text-sm font-medium text-text-muted hover:text-accent transition-all duration-300 mb-10"
             >
               <svg
                 width="14"
@@ -68,6 +68,7 @@ export default async function BlogPostPage({ params }: Props) {
                 strokeWidth="2.5"
                 strokeLinecap="round"
                 strokeLinejoin="round"
+                className="transition-transform duration-300 group-hover:-translate-x-1"
               >
                 <line x1="19" y1="12" x2="5" y2="12" />
                 <polyline points="12 19 5 12 12 5" />
@@ -76,11 +77,11 @@ export default async function BlogPostPage({ params }: Props) {
             </Link>
 
             {post.tags.length > 0 && (
-              <div className="flex flex-wrap gap-1.5 mb-4">
+              <div className="flex flex-wrap gap-1.5 mb-5">
                 {post.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="px-2.5 py-1 text-xs font-medium text-accent bg-accent/8 rounded-full"
+                    className="px-2.5 py-1 text-xs font-medium text-accent/80 bg-accent/6 rounded-full border border-accent/10"
                   >
                     {tag}
                   </span>
@@ -88,13 +89,15 @@ export default async function BlogPostPage({ params }: Props) {
               </div>
             )}
 
-            <h1 className="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-semibold text-text leading-[1.15] tracking-tight mb-4">
+            <h1 className="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-semibold text-text leading-[1.15] tracking-tight mb-5">
               {post.title}
             </h1>
 
-            <div className="flex items-center gap-4 text-sm text-text-muted mb-10 pb-10 border-b border-border">
+            <div className="flex items-center gap-4 text-sm text-text-muted mb-12 pb-8 border-b border-border/60">
               <span>{post.date}</span>
-              <span>{post.readTime}</span>
+              <span className="text-xs text-text-muted/50 bg-bg-alt px-2.5 py-0.5 rounded">
+                {post.readTime}
+              </span>
             </div>
 
             <BlogContent content={post.content} />

@@ -22,11 +22,13 @@ export function Footer() {
           <div>
             <Link
               href="/"
-              className="font-display text-lg font-semibold text-text"
+              className="group font-display text-lg font-semibold text-text"
             >
-              Santosh Pandey
+              <span className="border-b-2 border-transparent group-hover:border-accent transition-colors duration-300">
+                Santosh Pandey
+              </span>
             </Link>
-            <p className="text-sm text-text-muted mt-2 leading-relaxed max-w-xs">
+            <p className="text-sm text-text-muted mt-3 leading-relaxed max-w-xs">
               Entrepreneur, business leader, and civic advocate building the
               systems that will define Nepal&apos;s next decade.
             </p>
@@ -37,12 +39,12 @@ export function Footer() {
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-text-muted mb-3">
               Pages
             </p>
-            <nav className="flex flex-col gap-2">
+            <nav className="flex flex-col gap-2.5">
               {FOOTER_LINKS.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="text-sm text-text-muted hover:text-accent transition-colors"
+                  className="text-sm text-text-muted hover:text-accent hover:translate-x-0.5 transition-all duration-300 w-fit"
                 >
                   {link.label}
                 </Link>
@@ -55,16 +57,30 @@ export function Footer() {
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-text-muted mb-3">
               Connect
             </p>
-            <nav className="flex flex-col gap-2">
+            <nav className="flex flex-col gap-2.5">
               {socialLinks.map((link) => (
                 <a
                   key={link.label}
                   href={link.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-sm text-text-muted hover:text-accent transition-colors"
+                  className="group inline-flex items-center gap-1.5 text-sm text-text-muted hover:text-accent transition-all duration-300 w-fit"
                 >
                   {link.label}
+                  <svg
+                    width="10"
+                    height="10"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="opacity-0 group-hover:opacity-100 transition-all duration-300 -translate-y-0.5 translate-x-0.5"
+                  >
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
                 </a>
               ))}
             </nav>
@@ -77,7 +93,7 @@ export function Footer() {
           </p>
           <p className="text-xs text-text-muted/60">
             Press{" "}
-            <kbd className="px-1.5 py-0.5 bg-surface border border-border rounded text-[10px]">
+            <kbd className="px-1.5 py-0.5 bg-surface border border-border rounded text-[10px] shadow-[0_1px_0_1px_var(--border)]">
               &#8984;K
             </kbd>{" "}
             to navigate

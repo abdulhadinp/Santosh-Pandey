@@ -23,7 +23,7 @@ export function RecognitionStrip() {
             <motion.div
               key={item.title}
               variants={fadeUp}
-              className="group border-l-[3px] border-accent/30 hover:border-accent pl-5 py-3 transition-colors duration-300"
+              className="group relative border border-transparent hover:border-border/60 bg-transparent hover:bg-surface rounded-lg pl-5 pr-4 py-4 border-l-[3px] border-l-accent/30 hover:border-l-accent hover:card-shadow-hover hover:-translate-y-0.5 transition-all duration-400"
             >
               <p className="text-xs font-body uppercase tracking-[0.14em] text-accent font-semibold">
                 {item.year}
@@ -32,7 +32,7 @@ export function RecognitionStrip() {
                 {item.title}
               </h3>
               {item.detail && (
-                <p className="text-sm text-text-muted mt-0.5">{item.detail}</p>
+                <p className="text-sm text-text-muted mt-1">{item.detail}</p>
               )}
             </motion.div>
           ))}
@@ -56,7 +56,7 @@ export function RecognitionStrip() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: i * 0.08, ease }}
-                className="font-display text-lg sm:text-xl font-semibold text-text/30 hover:text-text/60 transition-colors duration-300 select-none"
+                className="font-display text-lg sm:text-xl font-semibold text-text/25 hover:text-accent/70 transition-colors duration-400 select-none cursor-default"
               >
                 {outlet}
               </motion.span>

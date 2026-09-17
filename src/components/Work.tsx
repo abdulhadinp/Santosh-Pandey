@@ -21,7 +21,7 @@ export function Work() {
           <motion.article
             key={venture.name}
             variants={scaleIn}
-            className="group relative border border-border rounded-md p-6 sm:p-8 bg-surface hover:border-accent/40 hover:shadow-lg hover:shadow-accent/5 transition-all duration-400"
+            className="group relative border border-border rounded-lg p-6 sm:p-8 bg-surface card-shadow hover:card-shadow-hover hover:-translate-y-1 hover:border-accent/30 transition-all duration-500"
           >
             <div className="flex items-start justify-between gap-3 mb-3">
               <div>
@@ -53,10 +53,10 @@ export function Work() {
                 href={venture.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 mt-4 text-sm font-medium text-accent hover:text-accent/80 transition-colors"
+                className="inline-flex items-center gap-1.5 mt-5 text-sm font-medium text-accent hover:text-accent/80 transition-all group/link"
               >
                 Visit
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="transition-transform duration-300 group-hover/link:-translate-y-0.5 group-hover/link:translate-x-0.5">
                   <line x1="7" y1="17" x2="17" y2="7" />
                   <polyline points="7 7 17 7 17 17" />
                 </svg>

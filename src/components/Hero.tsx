@@ -61,7 +61,7 @@ export function Hero() {
 
         {/* 2. Image */}
         <motion.div variants={fadeScale} className="w-full max-w-sm mx-auto">
-          <div className="aspect-[3/4] rounded-md overflow-hidden shadow-2xl shadow-black/10">
+          <div className="aspect-[3/4] rounded-md overflow-hidden shadow-2xl shadow-black/15">
             <Image
               src="/images/portrait.webp"
               alt="Santosh Pandey speaking on stage"
@@ -87,7 +87,7 @@ export function Hero() {
           <motion.div variants={fadeUp} className="mt-6 flex flex-wrap gap-3">
             <a
               href="#journey"
-              className="group inline-flex items-center gap-2 px-6 py-3 bg-accent text-white text-sm font-medium rounded-sm hover:bg-accent/90 transition-all duration-300"
+              className="group inline-flex items-center gap-2 px-6 py-3 bg-accent text-white text-sm font-medium rounded-lg shadow-md shadow-accent/20 hover:bg-accent/90 hover:shadow-lg hover:shadow-accent/25 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300"
             >
               Read the journey
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="transition-transform duration-300 group-hover:translate-y-0.5">
@@ -99,7 +99,7 @@ export function Hero() {
               href="https://www.linkedin.com/in/santoshpandeynepal/"
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-2 px-6 py-3 border border-border text-text-muted text-sm font-medium rounded-sm hover:border-accent hover:text-accent transition-all duration-300"
+              className="group inline-flex items-center gap-2 px-6 py-3 border border-border bg-surface text-text-muted text-sm font-medium rounded-lg hover:border-accent/40 hover:text-accent hover:shadow-md hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300"
             >
               Connect on LinkedIn
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5">
@@ -145,7 +145,7 @@ export function Hero() {
           <motion.div variants={fadeUp} className="mt-8 flex flex-wrap gap-3">
             <a
               href="#journey"
-              className="group inline-flex items-center gap-2 px-6 py-3 bg-accent text-white text-sm font-medium rounded-sm hover:bg-accent/90 transition-all duration-300"
+              className="group inline-flex items-center gap-2 px-6 py-3 bg-accent text-white text-sm font-medium rounded-lg shadow-md shadow-accent/20 hover:bg-accent/90 hover:shadow-lg hover:shadow-accent/25 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300"
             >
               Read the journey
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="transition-transform duration-300 group-hover:translate-y-0.5">
@@ -157,7 +157,7 @@ export function Hero() {
               href="https://www.linkedin.com/in/santoshpandeynepal/"
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-2 px-6 py-3 border border-border text-text-muted text-sm font-medium rounded-sm hover:border-accent hover:text-accent transition-all duration-300"
+              className="group inline-flex items-center gap-2 px-6 py-3 border border-border bg-surface text-text-muted text-sm font-medium rounded-lg hover:border-accent/40 hover:text-accent hover:shadow-md hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300"
             >
               Connect on LinkedIn
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5">
@@ -172,7 +172,7 @@ export function Hero() {
           variants={fadeScale}
           className="w-[380px] xl:w-[440px] shrink-0"
         >
-          <div className="aspect-[3/4] rounded-md overflow-hidden shadow-2xl shadow-black/10">
+          <div className="aspect-[3/4] rounded-md overflow-hidden shadow-2xl shadow-black/15">
             <Image
               src="/images/portrait.webp"
               alt="Santosh Pandey speaking on stage"

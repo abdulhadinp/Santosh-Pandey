@@ -37,28 +37,28 @@ export default function BlogPage() {
               <p className="text-text-muted">No posts yet. Check back soon.</p>
             </div>
           ) : (
-            <div className="space-y-0 divide-y divide-border">
+            <div className="space-y-0">
               {posts.map((post) => (
                 <Link
                   key={post.slug}
                   href={`/blog/${post.slug}`}
-                  className="group flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 sm:gap-6 py-5 sm:py-6 hover:bg-bg-alt/50 -mx-4 px-4 rounded-md transition-all duration-300"
+                  className="group flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 sm:gap-6 py-5 sm:py-6 -mx-4 px-4 border-b border-border/50 first:border-t hover:bg-surface hover:border-border rounded-lg hover:card-shadow-hover hover:-translate-y-0.5 transition-all duration-400"
                 >
                   <div className="flex-1 min-w-0">
                     <h2 className="text-base sm:text-lg font-display font-semibold text-text group-hover:text-accent transition-colors duration-300 leading-snug">
                       {post.title}
                     </h2>
                     {post.description && (
-                      <p className="text-sm text-text-muted mt-1 line-clamp-2">
+                      <p className="text-sm text-text-muted mt-1.5 line-clamp-2">
                         {post.description}
                       </p>
                     )}
                     {post.tags.length > 0 && (
-                      <div className="flex flex-wrap gap-1.5 mt-2">
+                      <div className="flex flex-wrap gap-1.5 mt-2.5">
                         {post.tags.map((tag) => (
                           <span
                             key={tag}
-                            className="px-2 py-0.5 text-[11px] font-medium text-accent bg-accent/8 rounded-full"
+                            className="px-2.5 py-0.5 text-[11px] font-medium text-accent/80 bg-accent/6 rounded-full border border-accent/10"
                           >
                             {tag}
                           </span>
@@ -68,7 +68,7 @@ export default function BlogPage() {
                   </div>
                   <div className="flex items-center gap-3 shrink-0">
                     <span className="text-sm text-text-muted">{post.date}</span>
-                    <span className="text-xs text-text-muted/60">
+                    <span className="text-xs text-text-muted/50 bg-bg-alt px-2 py-0.5 rounded">
                       {post.readTime}
                     </span>
                   </div>

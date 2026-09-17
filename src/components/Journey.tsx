@@ -42,13 +42,13 @@ export function Journey() {
                       whileInView={{ scale: 1 }}
                       viewport={viewportOnce}
                       transition={{ duration: 0.3, delay: 0.15, ease }}
-                      className="w-[12px] h-[12px] rounded-full bg-accent border-[2px] border-bg-alt shadow-sm shadow-accent/20"
+                      className="w-[12px] h-[12px] rounded-full bg-accent border-[2px] border-bg-alt shadow-[0_0_0_3px_rgba(181,35,29,0.12)]"
                     />
                   </div>
 
                   {/* Content card */}
                   <div
-                    className={`ml-10 sm:ml-0 sm:w-[calc(50%-32px)] ${
+                    className={`group ml-10 sm:ml-0 sm:w-[calc(50%-32px)] p-4 rounded-lg hover:bg-surface hover:card-shadow-hover transition-all duration-400 ${
                       isLeft ? "sm:pr-6 sm:text-right" : "sm:pl-6 sm:text-left"
                     }`}
                   >
